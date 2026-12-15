@@ -18,10 +18,10 @@ Donnees brutes : [`data/asteroide_plus_proche.csv`](data/asteroide_plus_proche.c
 
 <!-- NASA_START -->
 
-### Asteroide le plus proche le 2026-12-13
+### Asteroide le plus proche le 2026-12-15
 
 | Nom         |   Distance (km) |   Diametre max (m) |   Vitesse (km/h) | Potentiellement dangereux   |   Probabilite d'impact | Probabilite (dB)                          |
 |:------------|----------------:|-------------------:|-----------------:|:----------------------------|-----------------------:|:------------------------------------------|
-| (2013 JK14) |     5.40895e+07 |              54.71 |          38167.7 | non                         |                      0 | N/A (probabilite nulle ou non surveillee) |
+| (2019 UJ15) |      1.1465e+07 |             748.24 |          59398.1 | non                         |                      0 | N/A (probabilite nulle ou non surveillee) |
 
 <!-- NASA_END -->
