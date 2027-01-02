@@ -18,10 +18,10 @@ Donnees brutes : [`data/asteroide_plus_proche.csv`](data/asteroide_plus_proche.c
 
 <!-- NASA_START -->
 
-### Asteroide le plus proche le 2027-01-01
+### Asteroide le plus proche le 2027-01-02
 
 | Nom        |   Distance (km) |   Diametre max (m) |   Vitesse (km/h) | Potentiellement dangereux   |   Probabilite d'impact | Probabilite (dB)                          |
 |:-----------|----------------:|-------------------:|-----------------:|:----------------------------|-----------------------:|:------------------------------------------|
-| (2008 BX2) |     1.65967e+07 |             113.25 |          45686.4 | non                         |                      0 | N/A (probabilite nulle ou non surveillee) |
+| (2019 YP3) |     7.84457e+06 |              43.06 |          43203.6 | non                         |                      0 | N/A (probabilite nulle ou non surveillee) |
 
 <!-- NASA_END -->
